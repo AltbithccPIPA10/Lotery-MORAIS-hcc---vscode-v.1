@@ -1,0 +1,5 @@
+{
+  "name": "Lottery Analytics hcc - Morais",
+  "description": "A lottery analysis system for 15/25 number games with data ingestion, validation, and statistical summaries.",
+  "requestFramePermissions": []
+}
